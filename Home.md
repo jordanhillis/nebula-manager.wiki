@@ -1,1 +1,1 @@
-Welcome to the nebula-manager wiki!
+<p align="center"><a href="https://github.com/jordanhillis/nebula-manager/"><img src="https://raw.githubusercontent.com/jordanhillis/nebula-manager/refs/heads/main/resources/img/banner-web.png" alt="Nebula Manager"></a></p>
